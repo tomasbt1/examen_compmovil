@@ -1,0 +1,11 @@
+export 'package:solemne3/widgets/products/card_product.dart';
+export 'package:solemne3/widgets/products/detail_product.dart';
+export 'package:solemne3/widgets/products/form_product.dart';
+export 'package:solemne3/widgets/products/image_product.dart';
+export 'package:solemne3/widgets/products/price_product.dart';
+export 'package:solemne3/widgets/button.dart';
+export 'package:solemne3/widgets/login/login_container1.dart';
+export 'package:solemne3/widgets/login/login_container2.dart';
+export 'package:solemne3/widgets/card_container.dart';
+export 'package:solemne3/widgets/login/login_area_form.dart';
+export 'package:solemne3/widgets/login/login_form.dart';
